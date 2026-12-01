@@ -76,13 +76,44 @@ letterEnvelope.addEventListener('click', () => {
     modalBody.focus({ preventScroll: true });
 });
 
+// Día 2: revelar la canción solamente cuando esté disponible.
+const musicSurprise = document.getElementById('musicSurprise');
+const musicShell = document.getElementById('musicShell');
+const musicCard = document.getElementById('musicCard');
+
+musicShell.addEventListener('click', () => {
+    if (musicShell.getAttribute('aria-expanded') === 'true') return;
+    musicShell.setAttribute('aria-expanded', 'true');
+    musicShell.classList.add('is-open');
+    musicCard.hidden = false;
+    musicCard.focus({ preventScroll: true });
+});
+
+function resetMusic(isMusic) {
+    musicSurprise.hidden = !isMusic;
+    musicCard.hidden = true;
+    musicShell.classList.remove('is-open');
+    musicShell.setAttribute('aria-expanded', 'false');
+}
+
+function loadMusic(item) {
+    const song = item[3];
+    document.getElementById('musicTitle').textContent = song.title;
+    document.getElementById('musicArtist').textContent = song.artist;
+    document.getElementById('musicDedication').textContent = item[2];
+    document.getElementById('spotifyLink').href = song.spotify;
+}
+
 function show(d) {
     const locked = d > available();
     const isLetter = d === 1 && !locked;
+    const isMusic = d === 2 && !locked;
     modal.classList.toggle('letter-modal', isLetter);
+    modal.classList.toggle('music-modal', isMusic);
+    resetMusic(isMusic);
     letterEnvelope.hidden = !isLetter;
     letterEnvelope.setAttribute('aria-expanded', 'false');
-    modalBody.hidden = isLetter;
+    modalBody.hidden = isLetter || isMusic;
     modalBody.classList.remove('letter-reveal');
     modalBody.removeAttribute('tabindex');
     const icon = document.getElementById('modalicon');
@@ -94,6 +125,7 @@ function show(d) {
         document.getElementById('modalbody').textContent = 'Esta sorpresa estará disponible el ' + d + ' de diciembre, a las 12:00 a. m., hora dominicana.';
     } else {
         const item = days[d - 1];
+        if (isMusic) loadMusic(item);
         icon.textContent = item[0];
         document.getElementById('modaltitle').textContent = item[1];
         document.getElementById('modalbody').textContent = item[2];

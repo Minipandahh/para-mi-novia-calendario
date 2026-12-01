@@ -639,3 +639,49 @@ dialog::backdrop {
     from { opacity: 0; transform: translateY(14px) scale(.97); }
     to { opacity: 1; transform: translateY(0) scale(1); }
 }
+
+/* Día 2 · Concha musical y dedicatoria de Spotify */
+.music-modal { max-width: min(92vw, 500px); max-height: 88dvh; overflow-y: auto; }
+.music-surprise { margin: 16px auto 10px; }
+.music-shell {
+    display: grid; justify-items: center; gap: 8px; width: 100%;
+    border: 0; padding: 0; background: transparent; cursor: pointer;
+    color: #266583;
+}
+.shell-art { width: min(100%, 320px); overflow: visible; }
+.shell-bottom { fill: #8dc8e7; stroke: #5d9fc7; stroke-width: 1.5; }
+.shell-lid { transform-box: fill-box; transform-origin: center bottom; transition: transform .7s ease, opacity .7s ease; }
+.shell-lid > path:first-child { fill: #c3e9fb; stroke: #75b4d9; stroke-width: 2; }
+.shell-ribs { stroke: #f2fbff; stroke-width: 3; fill: none; }
+.shell-pearl { fill: #fff; stroke: #99d9f6; stroke-width: 3; filter: drop-shadow(0 0 12px #72c9ef); }
+.shell-note { fill: #327ba5; }
+.shell-whale { animation: shell-swim 4s ease-in-out infinite; }
+.shell-bubbles { animation: shell-float 3s ease-in-out infinite; }
+.shell-hint { font-size: 13px; padding: 6px; }
+.music-shell.is-open .shell-lid { transform: translateY(-45px) scaleY(.8); opacity: .8; }
+.music-shell.is-open .shell-hint { display: none; }
+.music-card {
+    margin-top: 4px; padding: 20px; border-radius: 22px; text-align: left;
+    background: linear-gradient(145deg, #124e70, #083349); color: #e5f7ff;
+    box-shadow: 0 12px 28px #124e7030; animation: music-reveal .55s ease both;
+}
+.music-track { display: flex; align-items: center; gap: 14px; }
+.music-disc {
+    flex: 0 0 70px; height: 70px; display: grid; place-items: center;
+    border-radius: 16px; background: radial-gradient(circle, #d1f5ff 0 8%, #297caa 9% 22%, #8bd5f4 23% 27%, #367da5 28% 44%, #83c9eb 45% 47%, #194c70 48% 100%);
+    color: #fff; font-size: 28px;
+}
+.music-track strong { display: block; font-size: 20px; margin: 4px 0; }
+.music-kicker { display: block; color: #a9d9f2; font-size: 9px; letter-spacing: .12em; }
+#musicArtist { color: #b8e1f4; font-size: 14px; }
+.spotify-link {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    margin-top: 20px; padding: 13px 10px; border-radius: 28px;
+    background: #1ed760; color: #082d1a; font-weight: 700; text-decoration: none;
+}
+.spotify-link:hover, .spotify-link:focus-visible { background: #78ed9d; outline: 2px solid #fff; }
+.music-dedication { text-align: center; line-height: 1.7; margin: 20px 0 8px; }
+.music-signature { display: block; text-align: center; font-size: 13px; color: #b6e4f7; }
+@keyframes shell-swim { 50% { transform: translate(12px, -4px); } }
+@keyframes shell-float { 50% { transform: translateY(-9px); opacity: .5; } }
+@keyframes music-reveal { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
