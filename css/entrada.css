@@ -288,3 +288,8 @@ p {
     animation: none !important;
   }
 }
+
+/* Desfase de la segunda ballena. */
+.whale-secondary {
+    animation-delay: -3s;
+}
