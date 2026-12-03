@@ -60,48 +60,19 @@
                 </span>
                 <span class="envelope-hint">Toca para abrir tu carta</span>
             </button>
-            <p class="modalbody" id="modalbody"></p>
-            <!-- Día 2: concha musical -->
-            <section class="music-surprise" id="musicSurprise" hidden>
-                <button class="music-shell" id="musicShell" type="button"
-                        aria-controls="musicCard" aria-expanded="false">
-                    <svg class="shell-art" viewBox="0 0 320 215" aria-hidden="true">
-                        <g class="shell-whale" fill="#9ed9ef">
-                            <path d="M12 43Q22 15 59 22Q85 25 103 48Q118 50 130 32Q136 49 127 57Q139 50 145 60Q118 75 103 61Q78 82 43 73Q13 69 12 43Z"/>
-                            <path d="M20 54Q54 72 102 61Q76 81 43 73Z" fill="#e3faff"/>
-                            <circle cx="30" cy="43" r="2.7" fill="#17445d"/>
-                        </g>
-                        <g class="shell-bubbles" fill="none" stroke="#a2dbf5">
-                            <circle cx="46" cy="105" r="6"/><circle cx="278" cy="55" r="10"/>
-                            <circle cx="263" cy="89" r="4"/><circle cx="68" cy="32" r="3"/>
-                        </g>
-                        <ellipse cx="160" cy="187" rx="104" ry="13" fill="#377eaa" opacity=".16"/>
-                        <path class="shell-bottom" d="M55 151Q160 117 265 151Q245 196 160 199Q75 196 55 151Z"/>
-                        <circle class="shell-pearl" cx="160" cy="145" r="23"/>
-                        <text class="shell-note" x="160" y="153" text-anchor="middle" font-size="25">♫</text>
-                        <g class="shell-lid">
-                            <path d="M55 151Q22 104 59 83Q69 55 102 68Q130 36 160 61Q190 36 218 68Q251 55 261 83Q298 104 265 151Q160 190 55 151Z"/>
-                            <path class="shell-ribs" d="M160 174Q93 138 59 83M160 174Q120 120 102 68M160 174V61M160 174Q200 120 218 68M160 174Q227 138 261 83"/>
-                        </g>
-                    </svg>
-                    <span class="shell-hint">Toca la concha para descubrir tu canción</span>
-                </button>
-                <div class="music-card" id="musicCard" hidden tabindex="-1">
-                    <div class="music-track">
-                        <div class="music-disc" aria-hidden="true">♫</div>
-                        <div>
-                            <span class="music-kicker">UNA CANCIÓN PARA TI</span>
-                            <strong id="musicTitle"></strong>
-                            <span id="musicArtist"></span>
-                        </div>
-                    </div>
-                    <a class="spotify-link" id="spotifyLink" target="_blank" rel="noopener noreferrer">
-                        <span aria-hidden="true">▶</span> Escuchar en Spotify
-                    </a>
-                    <p class="music-dedication" id="musicDedication"></p>
-                    <span class="music-signature">Con cariño, Alvis. 🩵🐋</span>
+            <section class="puzzle-wrap" id="puzzleWrap" hidden aria-label="Rompecabezas del día 3">
+                <p class="puzzle-intro">Arma nuestra foto pieza por pieza, mi amor. 🩵</p>
+                <div class="puzzle-board" id="puzzleBoard"></div>
+                <div class="puzzle-actions">
+                    <button class="puzzle-reset" id="puzzleReset" type="button">Mezclar de nuevo</button>
+                </div>
+                <p class="puzzle-help" id="puzzleHelp">Toca dos piezas para intercambiarlas.</p>
+                <div class="puzzle-message" id="puzzleMessage" hidden>
+                    <h3>Lo lograste, mi amor 🩵</h3>
+                    <p>Esta es una de mis fotos favoritas de nosotros. Cada vez que la veo recuerdo lo bonito que se siente estar contigo. Espero que nos queden muchísimos momentos así por vivir. Te amo demasiado. 🐋🩵</p>
                 </div>
             </section>
+            <p class="modalbody" id="modalbody"></p>
             <button class="done">Cerrar tesoro</button>
         </dialog>
         <script src="./js/sorpresas.js"></script>
