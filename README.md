@@ -1,3 +1,7 @@
+# COPIA TEST LOCAL — NO PUBLICAR
+
+Abrir index.html con Live Server. Panel de pruebas inferior. Para día 2: calendario.html?preview=day2.
+
 # Un océano de luz — GitHub Pages
 
 ## Primera publicación (solo la entrada)
