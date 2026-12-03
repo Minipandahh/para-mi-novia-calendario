@@ -31,3 +31,6 @@ Día 1: edita la primera entrada de `js/sorpresas.js` para cambiar la carta. En 
 Dos perlas, carta, promesas y reproductor oficial de Spotify (requiere interacción e internet; la disponibilidad de reproducción depende de Spotify). Código y estilos separados en `js/aniversario.js` y `css/aniversario.css`; textos en `js/sorpresas.js`.
 Prueba local: `calendario.html?preview=day4`.
 Los candados son visuales. No publicar material privado sin permiso.
+
+## R6 · Álbum del día 4
+Tres fotos por mes y una principal en el álbum final, que contiene las siete. Controles, deslizamiento y navegación por teclado. Las fotos están comprimidas y sin metadatos. GitHub Pages expone los archivos públicos; publica las fotos únicamente con permiso.

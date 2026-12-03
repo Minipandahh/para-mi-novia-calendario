@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
     <head>
-        <script src="./js/bloqueo.js?v=20261204-r5"></script>
+        <script src="./js/bloqueo.js?v=20261204-r7"></script>
         <meta charset="utf-8">
         <meta content="width=device-width,initial-scale=1" name="viewport">
         <meta content="#073952" name="theme-color">
         <title>Un océano de luz · Para mi novia</title>
-        <link href="./css/calendario.css?v=20261204-r5" rel="stylesheet">
-        <link href="./css/aniversario.css?v=20261204-r5" rel="stylesheet">
-        <script src="./js/ilustraciones.js?v=20261204-r5" defer></script>
+        <link href="./css/calendario.css?v=20261204-r7" rel="stylesheet">
+        <link href="./css/aniversario.css?v=20261204-r7" rel="stylesheet">
+        <script src="./js/ilustraciones.js?v=20261204-r7" defer></script>
     </head>
     <body>
         <!-- Portada oceánica -->
@@ -150,10 +150,12 @@
                 <article class="ann-memory" id="annFirst" hidden>
                     <small>04 DE OCTUBRE — 04 DE NOVIEMBRE</small>
                     <h3>Nuestro comienzo</h3><p id="annFirstText"></p>
+                    <div class="ann-album" data-ann-album="first" aria-label="Recuerdos de nuestro primer mes"><h4 class="ann-album-title">Recuerdos de nuestro primer mes</h4></div>
                 </article>
                 <article class="ann-memory" id="annSecond" hidden>
                     <small>04 DE NOVIEMBRE — 04 DE DICIEMBRE</small>
                     <h3>Nuestra historia</h3><p id="annSecondText"></p>
+                    <div class="ann-album" data-ann-album="second" aria-label="Recuerdos de nuestro segundo mes"><h4 class="ann-album-title">Recuerdos de nuestro segundo mes</h4></div>
                 </article>
                 <div class="ann-progress" aria-live="polite"><span id="annCount">0 de 2 perlas encontradas</span><span id="annLock">🔒</span></div>
                 <div class="ann-track"><span id="annProgress"></span></div>
@@ -168,13 +170,15 @@
                         <div id="annPromises"></div>
                     </div>
                     <p class="ann-ending" id="annEnding"></p>
+                    <div class="ann-album" data-ann-album="final" aria-label="Nuestro álbum de aniversario"><h4 class="ann-album-title">Nuestro pequeño álbum de amor</h4></div>
                     <button class="ann-replay" id="annReplay" type="button">Volver a vivir la sorpresa ↻</button>
                 </section>
             </section>
             <button class="done">Cerrar tesoro</button>
         </dialog>
-        <script src="./js/sorpresas.js?v=20261204-r5"></script>
-        <script src="./js/aniversario.js?v=20261204-r5"></script>
-        <script src="./js/calendario.js?v=20261204-r5"></script>
+        <script src="./js/sorpresas.js?v=20261204-r7"></script>
+        <script src="./js/aniversario.js?v=20261204-r7"></script>
+        <script src="./js/calendario.js?v=20261204-r7"></script>
+        <script src="./js/album-aniversario.js?v=20261204-r7"></script>
     </body>
 </html>
