@@ -12,7 +12,7 @@ async function check() {
         if (response.ok && !response.redirected) {
             opening = true;
             $('status').textContent = '¡Tu primer tesoro está listo! ♡';
-            target.searchParams.set('v', '20261203-r4');
+            target.searchParams.set('v', '20261204-r5');
             location.replace(target.href);
         }
     }
