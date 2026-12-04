@@ -1,7 +1,3 @@
-# COPIA TEST LOCAL — NO PUBLICAR
-
-Abrir index.html con Live Server. Panel de pruebas inferior. Para día 2: calendario.html?preview=day2.
-
 # Un océano de luz — GitHub Pages
 
 ## Primera publicación (solo la entrada)
@@ -34,3 +30,7 @@ Los candados son visuales. No publicar material privado sin permiso.
 
 ## R6 · Álbum del día 4
 Tres fotos por mes y una principal en el álbum final, que contiene las siete. Controles, deslizamiento y navegación por teclado. Las fotos están comprimidas y sin metadatos. GitHub Pages expone los archivos públicos; publica las fotos únicamente con permiso.
+
+
+## R8 · Día 5 — ¿Qué tanto nos conocemos?
+Diez preguntas, cuatro opciones mezcladas, corrección y puntuación, recuerdos y un tesoro que se abre con cualquier puntuación. Edita preguntas y mensaje en `js/quiz5.js`. Reutiliza tres imágenes del día 4 sin duplicarlas.

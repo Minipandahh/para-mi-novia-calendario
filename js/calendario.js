@@ -176,6 +176,9 @@ function show(d) {
     const isMusic = d === 2 && !locked;
     const isPuzzle = d === 3 && !locked;
     const isAnniversary = d === 4 && !locked;
+    const isQuiz = d === 5 && !locked;
+    modal.classList.toggle('quiz-modal', isQuiz);
+    if (!isQuiz) quizFive.hide();
     modal.classList.toggle('anniversary-modal', isAnniversary);
     if (!isAnniversary) anniversary.hide();
     puzzleWrap.hidden = !isPuzzle;
@@ -185,7 +188,7 @@ function show(d) {
     resetMusic(isMusic);
     letterEnvelope.hidden = !isLetter;
     letterEnvelope.setAttribute('aria-expanded', 'false');
-    modalBody.hidden = isLetter || isMusic || isPuzzle || isAnniversary;
+    modalBody.hidden = isLetter || isMusic || isPuzzle || isAnniversary || isQuiz;
     modalBody.classList.remove('letter-reveal');
     modalBody.removeAttribute('tabindex');
     const icon = document.getElementById('modalicon');
@@ -199,6 +202,7 @@ function show(d) {
         const item = days[d - 1];
         if (isMusic) loadMusic(item);
         if (isAnniversary) anniversary.show(item);
+        if (isQuiz) quizFive.show();
         icon.textContent = item[0];
         document.getElementById('modaltitle').textContent = item[1];
         document.getElementById('modalbody').textContent = item[2];

@@ -22,7 +22,7 @@ const days = [
             "embed": "https://open.spotify.com/embed/track/5bQLsyTrUaMQRfr6whwGe5?utm_source=generator"
         }
     ],
-    ['❋', 'Un deseo de salud', 'Deseo que te sientas mejor, que puedas comer con tranquilidad y que tu cuerpo encuentre el descanso que necesita. Cuídate mucho.'],
+    ['🐋', '¿Qué tanto nos conocemos?', 'Un pequeño juego de 10 preguntas sobre nosotros, ma.'],
     ['♫', 'Tu propia banda sonora', 'Elige una canción que te haga sentir feliz. Hoy la sorpresa es regalarte tres minutos para escucharla sin pensar en nada más.'],
     ['☀', 'Un rayito de sol', 'Que hoy encuentres luz incluso en los días nublados. Tu bienestar merece un lugar importante, siempre.'],
     ['♡', 'Gracias', 'Gracias por los momentos bonitos que hemos compartido, por las conversaciones y por el cariño. Son recuerdos que valoro sinceramente.'],
