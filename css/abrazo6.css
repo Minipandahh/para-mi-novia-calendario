@@ -1,0 +1,32 @@
+/* Día 6 · abrazo oceánico, aislado del resto de regalos. */
+.hug-modal {max-width:min(94vw,560px);max-height:90vh;max-height:90dvh;overflow-y:auto;padding:26px 18px 22px;}
+.hug-six {color:#e7f7ff;background:radial-gradient(ellipse at top,#296f98,#0c3956 55%,#082b43);border:1px solid #8dd0ea;border-radius:24px;padding:17px;margin:18px 0 4px;text-align:center;overflow:hidden;}
+.hug-six * {box-sizing:border-box;}
+.hug-six h3 {margin:12px 0 8px;color:#e6f7ff;font-size:20px;line-height:1.35;}
+.hug-six p {margin:8px 0;color:#d1edff;line-height:1.65;font-size:15px;}
+.hug-ocean {height:182px;position:relative;overflow:hidden;isolation:isolate;border:1px solid #b8e6ff55;border-radius:18px;background:radial-gradient(ellipse at 50% 0%,#a2e3ff65,transparent 75%),linear-gradient(#20688e,#103e5c);}
+.hug-whale {position:absolute;top:65px;width:43%;transition:transform 1s cubic-bezier(.2,.7,.3,1),left 1s,right 1s;}
+.hug-whale img {display:block;width:100%;height:auto;filter:drop-shadow(0 4px 9px #07345166);animation:hug-float 3s ease-in-out infinite;}
+.hug-left {left:0;transform:rotate(-7deg);}.hug-right {right:0;transform:scaleX(-1) rotate(-7deg);}
+.hug-right img {animation-delay:-1.5s;}.is-hugging .hug-left {left:8%;transform:rotate(0deg);}.is-hugging .hug-right {right:8%;transform:scaleX(-1) rotate(0deg);}
+.hug-heart {position:absolute;top:12px;left:50%;transform:translateX(-50%);color:#b8e9ff;font-size:40px;line-height:1.2;transition:color .5s,scale .5s;}
+.is-hugging .hug-heart {color:#ffd1e6;scale:1.18;text-shadow:0 0 15px #f0b6d5;}
+.hug-sparkles {position:absolute;top:31px;left:50%;white-space:nowrap;color:#ffdaed;opacity:0;font-size:22px;pointer-events:none;}
+.hug-pop .hug-sparkles {animation:hug-pop 1.3s .4s ease-out;}
+.hug-bubbles {position:absolute;inset:0;pointer-events:none;z-index:-1;}.hug-bubbles i {position:absolute;left:var(--x);bottom:-15px;width:var(--s);height:var(--s);border-radius:50%;border:1px solid #c6f1ff88;animation:hug-rise 7s linear infinite;animation-delay:var(--delay);}
+@keyframes hug-float {50%{transform:translateY(-5px)}}
+@keyframes hug-rise {from{transform:translateY(0);opacity:.1}30%{opacity:.7}to{transform:translateY(-200px);opacity:0}}
+@keyframes hug-pop {0%{opacity:0;transform:translate(-50%,25px) scale(.5)}35%{opacity:1}100%{opacity:0;transform:translate(-50%,-20px) scale(1.4)}}
+.hug-action {display:block;width:100%;margin:16px 0 7px;padding:13px 10px;min-height:48px;border:0;border-radius:14px;background:linear-gradient(110deg,#daf5ff,#90d5f5);color:#123b55;font:inherit;font-weight:700;cursor:pointer;}
+.hug-action:focus-visible,.hug-messages summary:focus-visible {outline:2px solid white;outline-offset:3px;}
+.hug-six .hug-counter {font-size:12px;color:#b7e5fc;margin:5px 0 13px;}
+.hug-photo {max-width:210px;margin:18px auto;padding:8px 8px 10px;background:#e8f7ff;border-radius:9px;transform:rotate(-2deg);box-shadow:0 8px 22px #06243b66;}
+.hug-photo img {display:block;width:100%;height:200px;object-fit:contain;background:#cce9f6;border-radius:4px;}
+.hug-photo figcaption {font-size:12px;color:#245676;margin-top:8px;}
+.hug-six .hug-note {font-size:13px;margin-bottom:14px;}
+.hug-messages {display:grid;gap:9px;text-align:left;}
+.hug-messages details {border:1px solid #a4d9f15c;border-radius:13px;background:#ffffff0c;}
+.hug-messages summary {padding:13px 12px;cursor:pointer;font-size:14px;font-weight:700;line-height:1.4;min-height:44px;}
+.hug-messages details p {padding:0 13px 13px;margin:0;white-space:pre-line;}
+@media(max-width:400px){.hug-six{padding:12px}.hug-modal{padding-left:12px;padding-right:12px}.hug-ocean{height:156px}.hug-whale{top:60px}}
+@media(prefers-reduced-motion:reduce){.hug-six *{animation:none!important;transition:none!important}}

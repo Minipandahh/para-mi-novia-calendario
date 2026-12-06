@@ -34,3 +34,6 @@ Tres fotos por mes y una principal en el álbum final, que contiene las siete. C
 
 ## R8 · Día 5 — ¿Qué tanto nos conocemos?
 Diez preguntas, cuatro opciones mezcladas, corrección y puntuación, recuerdos y un tesoro que se abre con cualquier puntuación. Edita preguntas y mensaje en `js/quiz5.js`. Reutiliza tres imágenes del día 4 sin duplicarlas.
+
+## R9 · Día 6 — Un abrazo a la distancia
+Dos ballenas animadas, abrazos ilimitados y cuatro cartitas editables en `js/abrazo6.js`; estilos en `css/abrazo6.css`. El contador se guarda localmente por navegador, no se transmite al autor. Reutiliza una foto del día 4 solo al recibir el primer abrazo. TEST: `calendario.html?preview=day6&gift=6`.
