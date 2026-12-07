@@ -37,3 +37,7 @@ Diez preguntas, cuatro opciones mezcladas, corrección y puntuación, recuerdos 
 
 ## R9 · Día 6 — Un abrazo a la distancia
 Dos ballenas animadas, abrazos ilimitados y cuatro cartitas editables en `js/abrazo6.js`; estilos en `css/abrazo6.css`. El contador se guarda localmente por navegador, no se transmite al autor. Reutiliza una foto del día 4 solo al recibir el primer abrazo. TEST: `calendario.html?preview=day6&gift=6`.
+
+
+## R11 · Día 7 — Las 7 estrellas de mi vida
+Siete estrellas aleatorias en doce escondites, mensajes acumulados y dedicatoria final. Los textos de las estrellas se editan en `js/estrellas7.js`; estilos en `css/estrellas7.css`. Reutiliza la foto principal del día 4 al completar el juego, sin duplicarla. TEST: `calendario.html?preview=day7&gift=7`.

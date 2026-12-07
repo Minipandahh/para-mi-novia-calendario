@@ -24,7 +24,7 @@ const days = [
     ],
     ['🐋', '¿Qué tanto nos conocemos?', 'Un pequeño juego de 10 preguntas sobre nosotros, ma.'],
     ['🩵', 'Un abrazo a la distancia', 'Un abrazito y cuatro cartitas para ti, ma.'],
-    ['☀', 'Un rayito de sol', 'Que hoy encuentres luz incluso en los días nublados. Tu bienestar merece un lugar importante, siempre.'],
+    ['★', 'Las 7 estrellas de mi vida', 'Cada estrellita es algo que me gusta de ti.'],
     ['♡', 'Gracias', 'Gracias por los momentos bonitos que hemos compartido, por las conversaciones y por el cariño. Son recuerdos que valoro sinceramente.'],
     ['✿', 'Una flor para ti', 'No necesitas una ocasión especial para merecer flores. Hoy esta pequeña flor es un deseo de alegría para tu día.'],
     ['☾', 'Una noche tranquila', 'Que esta noche puedas descansar con el corazón tranquilo. Que mañana tengas nuevas fuerzas y razones para sonreír.'],
