@@ -41,3 +41,7 @@ Dos ballenas animadas, abrazos ilimitados y cuatro cartitas editables en `js/abr
 
 ## R11 · Día 7 — Las 7 estrellas de mi vida
 Siete estrellas aleatorias en doce escondites, mensajes acumulados y dedicatoria final. Los textos de las estrellas se editan en `js/estrellas7.js`; estilos en `css/estrellas7.css`. Reutiliza la foto principal del día 4 al completar el juego, sin duplicarla. TEST: `calendario.html?preview=day7&gift=7`.
+
+
+## R12 · Día 8 — La máquina de los besitos
+Ocho besitos en orden, contador local persistente en modo normal, cápsulas animadas, sonidito opcional de cápsula y dedicatoria final. Edita textos en `js/besitos8.js` y estilos en `css/besitos8.css`. Reutiliza la foto principal del día 4. Las pruebas no guardan el contador real. TEST: `calendario.html?preview=day8&gift=8`.
