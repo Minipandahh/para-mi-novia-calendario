@@ -49,3 +49,6 @@ Ocho besitos en orden, contador local persistente en modo normal, cápsulas anim
 
 ## R13 · Día 9 — Una cita bajo el mar
 Menú interactivo con platos principales, bebidas y postres. La cuenta se genera con lo elegido y puedes editar el contenido en `js/restaurante9.js`; estilos en `css/restaurante9.css`. TEST: `calendario.html?preview=day9&gift=9`.
+
+## R14 · Corrección
+Se corrigen las cadenas multilínea del restaurante que impedían abrir los tesoros y se actualizan las referencias de caché.

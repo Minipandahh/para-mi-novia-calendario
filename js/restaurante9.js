@@ -5,9 +5,9 @@ const restaurantNine = (() => {
   const section = $('restNine');
   const content = {
     restaurant: 'Restaurante El Mejol',
-    welcome: 'Bienvenida mi amor. Hoy tenemos una mesita reservada para nosotros.
+    welcome: `Bienvenida mi amor. Hoy tenemos una mesita reservada para nosotros.
 
-Como sabes que me encanta comer contigo, te preparé nuestro propio restaurante. Pide todo lo que quieras yo invito. HSDHAHJDDASDA.',
+Como sabes que me encanta comer contigo, te preparé nuestro propio restaurante. Pide todo lo que quieras yo invito. HSDHAHJDDASDA.`,
     mains: [
       ['Alitas picantes', 385],
       ['Hamburguesa', 320],
@@ -30,11 +30,11 @@ Como sabes que me encanta comer contigo, te preparé nuestro propio restaurante.
       ['Donas', 150]
     ],
     receipt: 'Invita tu novio con mucho amor.',
-    ending: 'Waos mi amor, cómo me encanta comer contigo.
+    ending: `Waos mi amor, cómo me encanta comer contigo.
 
 Espero que pronto podamos salir a comer juntitos y hablar de nuestras locuras como siempre.
 
-Te amo muchísimo mi princesa.'
+Te amo muchísimo mi princesa.`
   };
   const groups = [
     ['restMains','principal',content.mains],
