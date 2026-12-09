@@ -26,7 +26,7 @@ const days = [
     ['🩵', 'Un abrazo a la distancia', 'Un abrazito y cuatro cartitas para ti, ma.'],
     ['★', 'Las 7 estrellas de mi vida', 'Cada estrellita es algo que me gusta de ti.'],
     ['💋', 'La máquina de los besitos', 'Una maquinita de besitos para ti, mi amor.'],
-    ['✿', 'Una flor para ti', 'No necesitas una ocasión especial para merecer flores. Hoy esta pequeña flor es un deseo de alegría para tu día.'],
+    ['🍽️', 'Una cita bajo el mar', 'Bienvenida mi amor. Hoy tenemos una mesita reservada para nosotros. Pide todo lo que quieras, yo invito.'],
     ['☾', 'Una noche tranquila', 'Que esta noche puedas descansar con el corazón tranquilo. Que mañana tengas nuevas fuerzas y razones para sonreír.'],
     ['✦', 'Un cumplido', 'Tu valor no depende de lo que puedas hacer por nadie. Eres importante por quien eres, con tus sueños, tus sentimientos y tu propia historia.'],
     ['☕', 'Un plan bonito', 'Una bebida que te guste, una buena película, una manta y un rato sin prisas. Un pequeño plan para disfrutar a tu ritmo.'],

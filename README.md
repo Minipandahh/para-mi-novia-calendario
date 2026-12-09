@@ -45,3 +45,7 @@ Siete estrellas aleatorias en doce escondites, mensajes acumulados y dedicatoria
 
 ## R12 · Día 8 — La máquina de los besitos
 Ocho besitos en orden, contador local persistente en modo normal, cápsulas animadas, sonidito opcional de cápsula y dedicatoria final. Edita textos en `js/besitos8.js` y estilos en `css/besitos8.css`. Reutiliza la foto principal del día 4. Las pruebas no guardan el contador real. TEST: `calendario.html?preview=day8&gift=8`.
+
+
+## R13 · Día 9 — Una cita bajo el mar
+Menú interactivo con platos principales, bebidas y postres. La cuenta se genera con lo elegido y puedes editar el contenido en `js/restaurante9.js`; estilos en `css/restaurante9.css`. TEST: `calendario.html?preview=day9&gift=9`.
