@@ -52,3 +52,7 @@ Menú interactivo con platos principales, bebidas y postres. La cuenta se genera
 
 ## R14 · Corrección
 Se corrigen las cadenas multilínea del restaurante que impedían abrir los tesoros y se actualizan las referencias de caché.
+
+
+## R15 · Día 10 — Tú y yo por el mundo
+Pasaporte interactivo con 5 destinos, sellos guardados en localStorage y dedicatoria final. Puedes editarlo en `js/pasaporte10.js` y `css/pasaporte10.css`. TEST: `calendario.html?preview=day10&gift=10`.
