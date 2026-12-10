@@ -56,3 +56,6 @@ Se corrigen las cadenas multilínea del restaurante que impedían abrir los teso
 
 ## R15 · Día 10 — Tú y yo por el mundo
 Pasaporte interactivo con 5 destinos, sellos guardados en localStorage y dedicatoria final. Puedes editarlo en `js/pasaporte10.js` y `css/pasaporte10.css`. TEST: `calendario.html?preview=day10&gift=10`.
+
+## R16
+Se vincula la hoja de estilos del pasaporte y se mejora su diseño móvil. No se cambian los mensajes.

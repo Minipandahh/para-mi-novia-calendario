@@ -25,7 +25,7 @@ Te amo muchísimo, mi princesa.
 BESOOOOOOOS. 🩵`
     };
 
-    const key = 'eva-pasaporte-2026';
+    const key = 'eva-pasaporte-2026' + (new URLSearchParams(location.search).has('preview') && ['localhost','127.0.0.1','[::1]'].includes(location.hostname) ? '-test' : '');
     const state = { visited: new Set() };
 
     const el = {
@@ -44,7 +44,7 @@ BESOOOOOOOS. 🩵`
     function loadState() {
         try {
             const raw = JSON.parse(localStorage.getItem(key) || '[]');
-            state.visited = new Set(Array.isArray(raw) ? raw : []);
+            state.visited = new Set(Array.isArray(raw) ? raw.filter(n => Number.isInteger(n) && n >= 0 && n < content.destinations.length) : []);
         } catch {
             state.visited = new Set();
         }
@@ -76,13 +76,14 @@ BESOOOOOOOS. 🩵`
             article.className = 'passport-card' + (done ? ' done' : '');
             article.innerHTML = `
                 <div class="passport-head">
-                    <div>
-                        <div class="passport-flag">${item.flag}</div>
+                    <div class="passport-dest">
+                        <div class="passport-flag">${item.flag}</div><div>
                         <h4 class="passport-country">${item.country}</h4>
-                        <p class="passport-place">${item.place}</p>
+                        <p class="passport-place">${item.place}</p></div>
                     </div>
-                    <span class="passport-badge">${done ? 'Sello conseguido ✈️' : 'Destino ' + (index + 1)}</span>
+                    <span class="passport-badge">${done ? '✓ Sellado' : '0' + (index + 1)}</span>
                 </div>
+                <div class="passport-ticket"><b>PUJ → ${["RIO","PAR","ROM","MLE","RD"][index]}</b><span>LOVE 0410 · 01A / 01B</span></div>
                 <p class="passport-message">${item.message}</p>
                 <button class="passport-stamp" type="button" ${done ? 'disabled' : ''}>${done ? 'Ya viajamos aquí 🩵' : 'Sellar destino'}</button>
             `;
