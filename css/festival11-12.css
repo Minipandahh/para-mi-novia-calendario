@@ -1,0 +1,52 @@
+/* Días 11 y 12 · Invitaciones conmemorativas. Estilos aislados. */
+#modal.festival-modal{box-sizing:border-box;width:min(94vw,470px);max-width:94vw;max-height:90vh;max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;padding:24px 16px 18px;border:1px solid #557960;background:radial-gradient(ellipse at 50% 0,#194d39 0,transparent 55%),#071e19;color:#f3f8ec;scrollbar-width:thin;scrollbar-color:#487b59 #0b271f}
+#modal.festival-modal[data-festival-day="12"]{background:radial-gradient(ellipse at 50% 0,#1b4231 0,transparent 52%),#0b1312;border-color:#6d865c}
+#modal.festival-modal .close{color:#d5f1dc;z-index:2;line-height:1;padding:8px;top:6px;right:6px}
+#modal.festival-modal .modalicon{font-size:25px;line-height:1.15}
+#modal.festival-modal .modaldate{color:#c5d9bf;margin:6px 0 8px;font-size:10px}
+#modal.festival-modal .modaltitle{font:clamp(25px,6.7vw,34px)/1.13 Georgia,serif;margin:4px 0 17px;color:#f4f7e9;overflow-wrap:break-word}
+#modal.festival-modal .done{color:#e1efd9;background:#173c2d;border:1px solid #517b5a;margin:18px 0 0;min-height:44px}
+.festival-gift{--accent:#e3cc88;--light:#c4ecb4;display:grid;gap:15px;min-width:0;text-align:center;font:15px/1.55 system-ui,sans-serif}
+.festival-gift[data-day="12"]{--accent:#f0d58b;--light:#c4ff87}
+.festival-copy{white-space:pre-line;margin:0;overflow-wrap:anywhere;color:#e6efe4}
+.festival-label{font-size:10px;font-weight:700;letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
+.festival-box-art{width:min(100%,280px);height:auto;display:block;margin:0 auto;overflow:visible}
+.festival-lid{transform-box:fill-box;transform-origin:center;transition:transform .65s cubic-bezier(.2,.7,.3,1),opacity .65s}
+.festival-unwrapping .festival-lid{transform:translate(-12px,-60px) rotate(-13deg);opacity:0}
+.festival-unwrapping .festival-box-art{animation:fest-pop .6s ease-out}
+.festival-button{border:0;border-radius:14px;width:100%;min-height:48px;padding:12px 16px;background:#dceeb7;color:#123725;font:700 15px/1.3 system-ui,sans-serif;cursor:pointer;box-shadow:0 5px 20px #0003}
+.festival-button:focus-visible,.festival-secondary:focus-visible{outline:3px solid #f1d791;outline-offset:3px}
+.festival-button:disabled{opacity:.75;cursor:default}
+.festival-secondary{min-height:44px;width:100%;border-radius:13px;border:1px solid #668d66;background:transparent;color:#d9efcf;padding:10px;font:600 14px/1.35 system-ui,sans-serif;cursor:pointer}
+.festival-reveal{position:relative;display:grid;gap:16px;animation:fest-reveal .55s ease both;min-width:0}
+.festival-ticket{position:relative;overflow:hidden;border-radius:19px;background:#f4f4e5;color:#173a2a;text-align:left;box-shadow:0 12px 30px #0006;min-width:0}
+.festival-ticket-head{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 8%,#31794e,#10462e 55%,#0a251d);color:#fff9e8;text-align:center;padding:19px 13px 0;isolation:isolate}
+.festival-gift[data-day="12"] .festival-ticket-head{background:radial-gradient(ellipse at 50% 8%,#426a29,#162c20 50%,#0a1714)}
+.festival-ticket-head .festival-label{position:relative;z-index:1;color:#e9dfaf;letter-spacing:.12em}
+.festival-ticket-head h3{font:800 clamp(25px,7vw,34px)/.98 system-ui,sans-serif;letter-spacing:-.045em;margin:10px 0 8px;color:#f8ffe9;position:relative;z-index:1}
+.festival-date-big{display:flex;justify-content:center;align-items:center;gap:10px;margin:12px 0 0;color:var(--accent);font:800 50px/.95 system-ui,sans-serif;position:relative;z-index:1}
+.festival-date-big small{font:700 10px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-align:left;color:#e1efcf}
+.festival-stage{display:block;width:100%;height:auto;margin:2px auto 0;max-height:99px}
+.festival-beam{animation:fest-light 3.5s ease-in-out infinite alternate;transform-origin:top center}
+.festival-beam:nth-child(2n){animation-delay:-1.7s}
+.festival-tear{height:14px;position:relative;background:#f4f4e5;border-bottom:1px dashed #9aab88}
+.festival-tear:before,.festival-tear:after{content:'';position:absolute;top:1px;width:20px;height:20px;border-radius:50%;background:#102a21;z-index:1}
+.festival-tear:before{left:-10px}.festival-tear:after{right:-10px}
+.festival-ticket-body{padding:15px 17px 17px;display:grid;gap:12px;min-width:0}
+.festival-ticket-body .festival-label{color:#56714f;letter-spacing:.10em}
+.festival-name{font:700 clamp(24px,6vw,30px)/1.1 Georgia,serif;margin:3px 0 0;color:#163f2b;overflow-wrap:anywhere}
+.festival-ticket-meta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 9px;padding:11px 0;border-top:1px solid #d3d9c1;border-bottom:1px solid #d3d9c1}
+.festival-ticket-meta span{display:block;font:600 13px/1.35 system-ui,sans-serif;overflow-wrap:anywhere;color:#1c402e}
+.festival-ticket-meta small{display:block;font-size:9px;color:#5b7255;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 3px}
+.festival-invite{margin:0;text-align:center;color:#255c3a;font:italic 17px/1.35 Georgia,serif}
+.festival-disclaimer{font-size:10px;color:#52634b;text-align:center;line-height:1.4;margin:0}
+.festival-letter{padding:15px 13px;background:#ffffff09;border:1px solid #87a67a45;border-radius:16px;display:grid;gap:10px}
+.festival-letter h3{font:23px/1.15 Georgia,serif;color:var(--accent);margin:0}
+.festival-confetti{position:absolute;inset:0 0 auto;height:210px;pointer-events:none;overflow:hidden;z-index:3}
+.festival-confetti i{position:absolute;left:var(--x);top:-15px;width:5px;height:10px;background:var(--c);border-radius:1px;animation:fest-confetti 1.2s var(--d) ease-in both}
+@keyframes fest-confetti{to{transform:translate(var(--dx),230px) rotate(340deg);opacity:0}}
+@keyframes fest-pop{50%{transform:scale(1.045)}100%{transform:scale(.96)}}
+@keyframes fest-reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fest-light{from{opacity:.18}to{opacity:.65}}
+@media(min-width:600px){#modal.festival-modal{padding:27px 24px 22px}.festival-ticket-body{padding:20px 23px}}
+@media(prefers-reduced-motion:reduce){.festival-gift *, .festival-gift *::before,.festival-gift *::after{animation:none!important;transition:none!important}.festival-confetti{display:none}}

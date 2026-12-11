@@ -15,6 +15,7 @@
         <link href="./css/aniversario.css?v=20261204-r7" rel="stylesheet">
         <script src="./js/ilustraciones.js?v=20261204-r7" defer></script>
         <link href="./css/pasaporte10.css?v=20261210-r16" rel="stylesheet">
+        <link href="./css/festival11-12.css?v=20261211-r17" rel="stylesheet">
     </head>
     <body>
         <!-- Portada oceánica -->
@@ -360,9 +361,57 @@
         </div>
     </div>
 </section>
+            <!-- Días 11 y 12 · Regalos independientes del Festival Presidente -->
+            <section id="festivalGift" class="festival-gift" hidden aria-label="Regalo del Festival Presidente">
+                <div id="festivalUnopened">
+                    <div class="festival-label" id="festivalKicker"></div>
+                    <svg class="festival-box-art" viewBox="0 0 300 205" aria-hidden="true">
+                        <defs><radialGradient id="festAura"><stop stop-color="#8ddc91" stop-opacity=".42"/><stop offset="1" stop-color="#8ddc91" stop-opacity="0"/></radialGradient><linearGradient id="festBox" x2="1" y2="1"><stop stop-color="#4e9b62"/><stop offset="1" stop-color="#174c34"/></linearGradient></defs>
+                        <ellipse cx="150" cy="104" rx="146" ry="99" fill="url(#festAura)"/>
+                        <g fill="#e7d9a0" opacity=".85"><path d="M38 37l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM260 62l3 8 8 3-8 3-3 8-3-8-8-3 8-3zM62 158l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM246 159l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><circle cx="75" cy="35" r="2"/><circle cx="230" cy="32" r="3"/><circle cx="31" cy="125" r="2"/></g>
+                        <ellipse cx="150" cy="187" rx="96" ry="10" fill="#000" opacity=".2"/>
+                        <rect x="70" y="82" width="160" height="101" rx="9" fill="url(#festBox)" stroke="#87b78a"/>
+                        <path d="M137 82h26v101h-26z" fill="#e2c784"/><path d="M149 82v101" stroke="#f8e7b5" opacity=".7"/>
+                        <g class="festival-lid"><rect x="61" y="65" width="178" height="32" rx="6" fill="#42885a" stroke="#a7c999"/><path d="M137 65h26v32h-26z" fill="#e9d398"/><path d="M150 66C64 57 90 6 124 29L150 66C236 57 210 6 176 29Z" fill="none" stroke="#e6cf8c" stroke-width="10" stroke-linejoin="round"/><path d="M150 65l-32 46m32-46 32 46" stroke="#e6cf8c" stroke-width="8" stroke-linecap="round"/></g>
+                        <g transform="translate(198 128) rotate(12)"><rect x="-29" y="-10" width="58" height="36" rx="5" fill="#f4edcf"/><text x="0" y="4" font-size="9" text-anchor="middle" fill="#244b35">Para mi</text><text x="0" y="16" font-size="11" text-anchor="middle" fill="#244b35">amor ♡</text></g>
+                    </svg>
+                    <p class="festival-copy" id="festivalIntro"></p>
+                    <button id="festivalOpen" class="festival-button" type="button" style="margin-top:16px">Abrir mi regalo ♡</button>
+                </div>
+                <div id="festivalReveal" class="festival-reveal" hidden>
+                    <div id="festivalConfetti" class="festival-confetti" aria-hidden="true"></div>
+                    <article class="festival-ticket" aria-label="Entrada conmemorativa">
+                        <div class="festival-ticket-head">
+                            <div class="festival-label" id="festivalTicketKicker"></div>
+                            <h3>FESTIVAL<br>PRESIDENTE</h3>
+                            <div class="festival-date-big"><span id="festivalNumber"></span><small>DICIEMBRE<br>2026</small></div>
+                            <svg class="festival-stage" viewBox="0 0 320 90" aria-hidden="true">
+                                <g fill="#c0f090"><path class="festival-beam" d="M20 0L0 90H128Z"/><path class="festival-beam" d="M100 0L40 90H195Z"/><path class="festival-beam" d="M230 0L130 90H300Z"/><path class="festival-beam" d="M300 0L212 90H320Z"/></g>
+                                <path d="M50 66V16H270V66M50 16h220" fill="none" stroke="#91b98a" stroke-width="2" opacity=".5"/><rect x="81" y="24" width="158" height="41" rx="3" fill="#0d2b21" stroke="#8daf75"/><text x="160" y="50" font-family="system-ui,sans-serif" font-weight="700" font-size="14" fill="#e5f6bc" text-anchor="middle">TÚ Y YO ♡</text>
+                                <path d="M0 90V77q7-9 14 0v13h8V73q8-9 16 0v17h8V80q7-9 14 0v10h8V70q8-9 16 0v20h8V76q8-9 16 0v14h8V70q8-9 16 0v20h8V76q8-9 16 0v14h8V73q8-9 16 0v17h8V80q8-9 16 0v10h8V70q8-9 16 0v20h8V76q8-9 16 0v14h8V70q8-9 16 0v20h8V80q8-9 16 0v10h8V74q8-9 16 0v16z" fill="#061b14"/>
+                            </svg>
+                        </div>
+                        <div class="festival-tear" aria-hidden="true"></div>
+                        <div class="festival-ticket-body">
+                            <div><div class="festival-label">Invitada especial</div><p class="festival-name" id="festivalName" tabindex="-1">Evangely</p></div>
+                            <div class="festival-ticket-meta">
+                                <div><small>Acompañante</small><span>Alvis</span></div>
+                                <div><small>Zona</small><span>Terreno</span></div>
+                                <div><small>Fecha</small><span id="festivalFullDate"></span></div>
+                                <div><small>Experiencia</small><span id="festivalExperience"></span></div>
+                            </div>
+                            <p class="festival-invite">Invita tu novio ♡</p>
+                            <p class="festival-disclaimer">Entrada conmemorativa · No válida para acceso</p>
+                        </div>
+                    </article>
+                    <div class="festival-letter"><h3>Para ti, mi amor</h3><p class="festival-copy" id="festivalDedication"></p></div>
+                    <button id="festivalSave" class="festival-button" type="button">Guardar mi entrada ↓</button>
+                    <button id="festivalReplay" class="festival-secondary" type="button">Volver a abrir mi regalo ↻</button>
+                </div>
+            </section>
             <button class="done">Cerrar tesoro</button>
         </dialog>
-        <script src="./js/sorpresas.js?v=20261210-r16"></script>
+        <script src="./js/sorpresas.js?v=20261211-r17"></script>
         <script src="./js/aniversario.js?v=20261204-r7"></script>
         <script src="./js/quiz5.js?v=20261205-r8"></script>
         <script src="./js/abrazo6.js?v=20261206-r10"></script>
@@ -370,7 +419,8 @@
         <script src="./js/besitos8.js?v=20261208-r12"></script>
         <script src="./js/restaurante9.js?v=20261209-r14"></script>
         <script src="./js/pasaporte10.js?v=20261210-r16"></script>
-        <script src="./js/calendario.js?v=20261210-r15"></script>
+        <script src="./js/festival11-12.js?v=20261211-r17"></script>
+        <script src="./js/calendario.js?v=20261211-r17"></script>
         <script src="./js/album-aniversario.js?v=20261204-r7"></script>
     </body>
 </html>

@@ -59,3 +59,7 @@ Pasaporte interactivo con 5 destinos, sellos guardados en localStorage y dedicat
 
 ## R16
 Se vincula la hoja de estilos del pasaporte y se mejora su diseño móvil. No se cambian los mensajes.
+
+
+## R17 · Días 11 y 12 — Festival Presidente
+Regalos independientes, zona Terreno, invitaciones simbólicas en PNG y dedicatorias. Edita `js/festival11-12.js` y `css/festival11-12.css`. Las entradas no son válidas para acceso; no contienen QR ni códigos reales. TEST: `calendario.html?preview=day11&gift=11` y `calendario.html?preview=day12&gift=12`.
